@@ -2707,15 +2707,15 @@
     ],
     "isBatch": false,
     "schedule": {
-      "2026-12-11": "EP 01 (첫방)",
-      "2026-12-12": "EP 02 (미정)"
+      "2026-12-25": "EP 01 (첫 방송, KST 21:50)",
+      "2026-12-26": "EP 02 (KST 21:50) (미정)"
     },
     "episodes": "10부작",
     "cast": "한효주, 공명, 김신록, 성준",
     "rating": "확인 중",
-    "synopsis": "야구를 멈췄던 선수와 변호사 출신 에이전트가 다시 꿈에 도전하는 이야기. iMBC의 웨이브 12월 라인업에 따르면 MBC에서 12월 11일 첫 방송하고 한국 웨이브에서도 제공한다. 웨이브 회차별 공개 시각과 작품 직링크는 확인 중.",
+    "synopsis": "야구를 멈췄던 선수와 변호사 출신 에이전트가 다시 꿈에 도전하는 이야기. MBC 금토드라마, '라이어' 후속으로 2주 편성 공백 뒤 12월 25일 밤 9시 50분 첫 방송.",
     "poster": "posters/your-ground.jpg",
-    "verifiedAt": "2026-11-30"
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "family-matters-season-2",
@@ -2729,6 +2729,15 @@
         "regions": [
           "KR"
         ]
+      },
+      {
+        "name": "Viki",
+        "label": "Rakuten Viki",
+        "url": "https://www.viki.com/tv/41000c-family-matters",
+        "regions": [
+          "US"
+        ],
+        "schedule": {}
       }
     ],
     "isBatch": false,
@@ -2739,7 +2748,7 @@
     "cast": "배두나, 백윤식, 박병은, 로몬, 이수현",
     "rating": "확인 중",
     "synopsis": "과거를 숨기고 새 도시로 떠난 영수네 가족이 더 거대한 적으로부터 서로를 지키려는 이야기. 쿠팡플레이 공식 채널 기준 12월 18일 오후 8시 한국 첫 공개. 공개 회차 수와 시즌 2 시청 직링크는 확인 중.",
-    "poster": "",
-    "verifiedAt": "2026-11-30"
+    "poster": "posters/family-matters-2.jpg",
+    "verifiedAt": "2026-12-01"
   }
 ]

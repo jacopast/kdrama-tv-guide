@@ -7,7 +7,7 @@ tags: [kdrama, streaming, us_tv_guide, tv_schedule, channel_matrix, live_weekly]
 ---
 
 # 한국·미국 K-드라마 생방송 편성표 (지난 주 + 이번 주 + 다음 주)
-> **기준 주차**: `2026년 11월 5주차 (11/30 ~ 12/6)` | **기준 시간**: `ET 2026-11-30 13:05 · KST 2026-12-01 03:05`
+> **기준 주차**: `2026년 11월 5주차 (11/30 ~ 12/6)` | **기준 시간**: `ET 2026-12-01 15:19 · KST 2026-12-02 05:19`
 
 > [!TIP] **레트로 웹 대시보드 바로가기**
 > 브라우저에서 타이포 중심의 미니멀한 화면으로, 지난 주/이번 주/다음 주 탭을 눌러가며 보려면:
@@ -21,7 +21,6 @@ tags: [kdrama, streaming, us_tv_guide, tv_schedule, channel_matrix, live_weekly]
 | **`CH 01 NETFLIX`** | - | - | - | - | - | [100일의 거짓말](https://www.netflix.com/title/82682433) `EP 15` | [100일의 거짓말](https://www.netflix.com/title/82682433) `EP 16 (최종화)` | [푸른길](https://www.netflix.com/title/81941626) `8부작 전편 공개 (11/20~)`<br>[꿀알바](https://www.netflix.com/title/81997887) `8부작 전편 공개 (10/30~)`<br>[사랑의 온도](https://www.netflix.com/title/80999068) `Netflix US 라이브러리 추가 (신작 아님)`<br>[리멤버 - 아들의 전쟁](https://www.netflix.com/title/80998942) `Netflix US 라이브러리 추가 (신작 아님)`<br>[찬란한 유산](https://www.netflix.com/title/70215460) `28부작 · 11월 US 입점 (일자 미정, 신작 아님)`<br>[모던파머](https://www.netflix.com/title/82066733) `20부작 · 11월 US 입점 (일자 미정, 신작 아님)`<br>[바람의 화원](https://www.netflix.com/title/70125767) `20부작 · 11월 US 입점 (일자 미정, 신작 아님)`<br>[가면](https://www.netflix.com/title/81997862) `20부작 · 11월 US 입점 (일자 미정, 신작 아님)`<br>[추적자 THE CHASER](https://www.netflix.com/title/83243284) `16부작 · 11월 US 입점 (일자 미정, 신작 아님)` |
 | **`CH 02 HULU / D+`** | - | - | [재혼 황후](https://www.hulu.com/series/b02d61cd-3aab-4412-b33d-3512712a91f0) `EP 09~10 (최종화)`<br>[메리 베리 러브](https://www.hulu.com/series/merry-berry-love-dfa34bdf-143d-4053-aec9-ab38496249de) `EP 08` | - | [라이어](https://www.hulu.com/series/the-perfect-lie-0facd8bd-5d72-40a3-bdf9-de81110d6462) `EP 09` | [라이어](https://www.hulu.com/series/the-perfect-lie-0facd8bd-5d72-40a3-bdf9-de81110d6462) `EP 10` | - | - |
 | **`CH 03 PRIME VIDEO`** | [나의 유죄인간](https://www.primevideo.com/detail/0INEYNSINLQC82ZUIFLK7VNV09) `EP 12 (최종화, Prime 미국 표기)` | [나인 투 식스](https://www.primevideo.com/detail/0JRZLO4QTYXGBBQWGCQ0LF4W5H) `EP 01 (Prime 미국 표기)` | [나인 투 식스](https://www.primevideo.com/detail/0JRZLO4QTYXGBBQWGCQ0LF4W5H) `EP 02 (Prime 미국 표기)` | - | [파이널 테이블](https://www.primevideo.com/detail/0N3OHMS8K24DKH0IKMV9A7BS5U) `EP 11 (Prime 미국 표기)` | [파이널 테이블](https://www.primevideo.com/detail/0N3OHMS8K24DKH0IKMV9A7BS5U) `EP 12 (최종화, Prime 미국 표기)` | - | - |
-| **`CH 05 RAKUTEN VIKI`** | - | - | - | - | - | - | - | - |
 | **`KR 01 SBS`** | - | - | [나인 투 식스](https://programs.sbs.co.kr/drama/ninetosix/main) `EP 01 (첫방, KST 21:00)` | [나인 투 식스](https://programs.sbs.co.kr/drama/ninetosix/main) `EP 02 (KST 21:00)` | [굿파트너2](https://programs.sbs.co.kr/drama/goodpartner2/main) `EP 03 (KST 21:50)` | [굿파트너2](https://programs.sbs.co.kr/drama/goodpartner2/main) `EP 04 (KST 21:50)` | - | - |
 | **`KR 02 MBC`** | [가족관계증명서](https://m.imbc.com/program/1006903100000100000) `EP 86 (KST 19:05)` | [가족관계증명서](https://m.imbc.com/program/1006903100000100000) `EP 87 (예고 확인, KST 19:05)` | [가족관계증명서](https://m.imbc.com/program/1006903100000100000) `EP 88 (KST 19:05)` | [가족관계증명서](https://m.imbc.com/program/1006903100000100000) `EP 89 (KST 19:05)` | [라이어](https://m.imbc.com/program/1006930100000100000) `EP 09`<br>[가족관계증명서](https://m.imbc.com/program/1006903100000100000) `EP 90 (KST 19:05)` | [라이어](https://m.imbc.com/program/1006930100000100000) `EP 10` | - | - |
 | **`KR 03 KBS2`** | [욕망의 덫](https://program.kbs.co.kr/2tv/drama/yokmang) `EP 63 (KST 19:50)` | [욕망의 덫](https://program.kbs.co.kr/2tv/drama/yokmang) `EP 64 (KST 19:50)` | [욕망의 덫](https://program.kbs.co.kr/2tv/drama/yokmang) `EP 65 (KST 19:50)` | [욕망의 덫](https://program.kbs.co.kr/2tv/drama/yokmang) `EP 66 (KST 19:50)`<br>[KBS 드라마스페셜 2026 사운드:트랙](https://program.kbs.co.kr/2tv/drama/soundtrack/) `나의 외로움이 널 부를 때 (KST 22:00)` | [욕망의 덫](https://program.kbs.co.kr/2tv/drama/yokmang) `EP 67 (KST 19:50)` | [문무](https://program.kbs.co.kr/2tv/drama/munmu) `EP 05 (KST 21:20)`<br>[사랑이 온다](https://program.kbs.co.kr/2tv/drama/loveonthemenu) `EP 34 (KST 20:00)` | [문무](https://program.kbs.co.kr/2tv/drama/munmu) `EP 06 (KST 21:20)`<br>[사랑이 온다](https://program.kbs.co.kr/2tv/drama/loveonthemenu) `EP 35 (KST 20:00)` | - |
@@ -38,12 +37,11 @@ tags: [kdrama, streaming, us_tv_guide, tv_schedule, channel_matrix, live_weekly]
 ## 이번 주 편성표 (2026년 11월 5주차 (11/30 ~ 12/6))
 각 드라마 제목을 클릭하면 해당 OTT의 본방 시청 페이지로 바로 이동합니다.
 
-| 채널 / OTT | 월 (11/30) (오늘) | 화 (12/1) | 수 (12/2) | 목 (12/3) | 금 (12/4) | 토 (12/5) | 일 (12/6) | 전편 공개 (Batch) |
+| 채널 / OTT | 월 (11/30) | 화 (12/1) (오늘) | 수 (12/2) | 목 (12/3) | 금 (12/4) | 토 (12/5) | 일 (12/6) | 전편 공개 (Batch) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **`CH 01 NETFLIX`** | - | - | - | - | - | - | - | [푸른길](https://www.netflix.com/title/81941626) `8부작 전편 공개 (11/20~)`<br>[사랑의 온도](https://www.netflix.com/title/80999068) `Netflix US 라이브러리 추가 (신작 아님)`<br>[리멤버 - 아들의 전쟁](https://www.netflix.com/title/80998942) `Netflix US 라이브러리 추가 (신작 아님)`<br>[찬란한 유산](https://www.netflix.com/title/70215460) `28부작 · 11월 US 입점 (일자 미정, 신작 아님)`<br>[모던파머](https://www.netflix.com/title/82066733) `20부작 · 11월 US 입점 (일자 미정, 신작 아님)`<br>[바람의 화원](https://www.netflix.com/title/70125767) `20부작 · 11월 US 입점 (일자 미정, 신작 아님)`<br>[가면](https://www.netflix.com/title/81997862) `20부작 · 11월 US 입점 (일자 미정, 신작 아님)`<br>[추적자 THE CHASER](https://www.netflix.com/title/83243284) `16부작 · 11월 US 입점 (일자 미정, 신작 아님)` |
 | **`CH 02 HULU / D+`** | - | - | [메리 베리 러브](https://www.hulu.com/series/merry-berry-love-dfa34bdf-143d-4053-aec9-ab38496249de) `미국 Hulu 신회차 (회차 번호 확인 중)` | - | - | - | - | - |
 | **`CH 03 PRIME VIDEO`** | - | - | - | - | - | [신의 구슬](https://www.primevideo.com/search/ref=atv_nb_sug?phrase=Sacred%20Jewel) `미국 공개 예정 (미정)` | - | - |
-| **`CH 05 RAKUTEN VIKI`** | - | - | - | - | - | - | - | - |
 | **`KR 01 SBS`** | - | - | [나인 투 식스](https://programs.sbs.co.kr/drama/ninetosix/main) `EP 03 (KST 21:00)` | [나인 투 식스](https://programs.sbs.co.kr/drama/ninetosix/main) `EP 04 (KST 21:00) (미정)` | [굿파트너2](https://programs.sbs.co.kr/drama/goodpartner2/main) `EP 05 (KST 21:50)` | [굿파트너2](https://programs.sbs.co.kr/drama/goodpartner2/main) `EP 06 (KST 21:50) (미정)` | - | - |
 | **`KR 02 MBC`** | [가족관계증명서](https://m.imbc.com/program/1006903100000100000) `EP 91 (KST 19:05)` | [가족관계증명서](https://m.imbc.com/program/1006903100000100000) `EP 92 (MBC 예고 확인)` | [가족관계증명서](https://m.imbc.com/program/1006903100000100000) `EP 93 (KST 19:05) (미정)` | [가족관계증명서](https://m.imbc.com/program/1006903100000100000) `EP 94 (KST 19:05) (미정)` | [라이어](https://m.imbc.com/program/1006930100000100000) `EP 11 (MBC 예고 확인)`<br>[가족관계증명서](https://m.imbc.com/program/1006903100000100000) `EP 95 (KST 19:05) (미정)` | [라이어](https://m.imbc.com/program/1006930100000100000) `EP 12 (KST 21:50) (미정)` | - | - |
 | **`KR 03 KBS2`** | [욕망의 덫](https://program.kbs.co.kr/2tv/drama/yokmang) `EP 68 (KBS 11/30 다시보기)` | [욕망의 덫](https://program.kbs.co.kr/2tv/drama/yokmang) `EP 69 (KST 19:50) (미정)` | [욕망의 덫](https://program.kbs.co.kr/2tv/drama/yokmang) `EP 70 (KST 19:50) (미정)` | [욕망의 덫](https://program.kbs.co.kr/2tv/drama/yokmang) `EP 71 (KST 19:50) (미정)` | [욕망의 덫](https://program.kbs.co.kr/2tv/drama/yokmang) `EP 72 (KST 19:50) (미정)` | [문무](https://program.kbs.co.kr/2tv/drama/munmu) `EP 07 (KST 21:20) (미정)`<br>[사랑이 온다](https://program.kbs.co.kr/2tv/drama/loveonthemenu) `EP 36 (KST 20:00) (미정)` | [문무](https://program.kbs.co.kr/2tv/drama/munmu) `EP 08 (KST 21:20) (미정)`<br>[사랑이 온다](https://program.kbs.co.kr/2tv/drama/loveonthemenu) `EP 37 (KST 20:00) (미정)` | - |
@@ -65,9 +63,8 @@ tags: [kdrama, streaming, us_tv_guide, tv_schedule, channel_matrix, live_weekly]
 | **`CH 01 NETFLIX`** | - | - | - | - | [천천히 강렬하게](https://www.netflix.com/title/81987919) `파트 1 · EP 01~08` | - | - | [푸른길](https://www.netflix.com/title/81941626) `8부작 전편 공개 (11/20~)`<br>[사랑의 온도](https://www.netflix.com/title/80999068) `Netflix US 라이브러리 추가 (신작 아님)`<br>[리멤버 - 아들의 전쟁](https://www.netflix.com/title/80998942) `Netflix US 라이브러리 추가 (신작 아님)`<br>[찬란한 유산](https://www.netflix.com/title/70215460) `28부작 · 11월 US 입점 (일자 미정, 신작 아님)`<br>[모던파머](https://www.netflix.com/title/82066733) `20부작 · 11월 US 입점 (일자 미정, 신작 아님)`<br>[바람의 화원](https://www.netflix.com/title/70125767) `20부작 · 11월 US 입점 (일자 미정, 신작 아님)`<br>[가면](https://www.netflix.com/title/81997862) `20부작 · 11월 US 입점 (일자 미정, 신작 아님)`<br>[추적자 THE CHASER](https://www.netflix.com/title/83243284) `16부작 · 11월 US 입점 (일자 미정, 신작 아님)` |
 | **`CH 02 HULU / D+`** | - | - | [메리 베리 러브](https://www.hulu.com/series/merry-berry-love-dfa34bdf-143d-4053-aec9-ab38496249de) `미국 Hulu 신회차 (회차 번호 확인 중)` | - | - | - | - | - |
 | **`CH 03 PRIME VIDEO`** | - | - | - | - | - | - | - | - |
-| **`CH 05 RAKUTEN VIKI`** | - | - | - | - | - | - | - | - |
 | **`KR 01 SBS`** | - | - | - | - | [굿파트너2](https://programs.sbs.co.kr/drama/goodpartner2/main) `EP 07 (KST 21:50) (미정)` | [굿파트너2](https://programs.sbs.co.kr/drama/goodpartner2/main) `EP 08 (KST 21:50) (미정)` | - | - |
-| **`KR 02 MBC`** | - | - | - | - | [너의 그라운드](https://enews.imbc.com/News/RetrieveNewsInfo/526225) `EP 01 (첫방)` | [너의 그라운드](https://enews.imbc.com/News/RetrieveNewsInfo/526225) `EP 02 (미정)` | - | - |
+| **`KR 02 MBC`** | - | - | - | - | - | - | - | - |
 | **`KR 03 KBS2`** | - | - | - | - | - | - | - | - |
 | **`KR 05 tvN`** | [두번째 시그널](https://tvn.cjenm.com/ko/Signal-Part2/) `EP 01~02 (첫 방송, KST 22:00)` | [두번째 시그널](https://tvn.cjenm.com/ko/Signal-Part2/) `EP 03 (KST 22:00)` | [뜨거운 안녕](https://tvn.cjenm.com/ko/happyanding/) `EP 09 (KST 22:50) (미정)` | [뜨거운 안녕](https://tvn.cjenm.com/ko/happyanding/) `EP 10 (KST 22:50) (미정)` | - | - | - | - |
 | **`KR 06 JTBC`** | - | - | - | - | - | - | - | - |
@@ -170,36 +167,6 @@ tags: [kdrama, streaming, us_tv_guide, tv_schedule, channel_matrix, live_weekly]
 - **[신의 구슬 (Sacred Jewel)](https://www.primevideo.com/search/ref=atv_nb_sug?phrase=Sacred%20Jewel)** `[방영일: 2026-12-05]` `(확인: 2026-11-30)` — 📊 시청률 확인 중 | 14부작 | 안보현, 이성민, 수현, 하윤경, 윤균상
   > 1258년 고려, 나라를 지키는 성물 관음보주를 찾아 전쟁터로 나선 호송대와 그들을 구하려는 황녀의 이야기. JTBC 12월 5일 밤 10시 40분 첫 방송. 한국 쿠팡플레이는 1화부터 동시 방영하며 방송 뒤 다시보기를 독점 제공한다. SLL은 Prime Video 해외 공개를 안내했다. 미국 Prime 작품 직링크 및 회차별 공개 일정은 확인 중.
 
-### `CH 05 RAKUTEN VIKI`
-- **[최애의 사원 (My Bias, My Boss)](https://www.viki.com/tv/41633c-my-bias-my-boss)** `[방영일: 2026-08-03, 2026-08-04, 2026-08-10, 2026-08-11, 2026-08-17, 2026-08-18, 2026-08-24, 2026-08-25, 2026-08-31, 2026-09-01, 2026-09-07, 2026-09-08]` `(확인: 2026-09-07)` — 📊 시청률 4.0% (5회, 닐슨코리아 전국가구) | 12부작 | 강훈, 김혜준, 차우민, 유나
-  > 이름처럼 뭐든 남다른 신입사원 남다름이 회사에서 자신이 좋아하던 아이돌 겸 배우 강하기를 상사로 만나며 벌어지는 오피스 로맨틱 코미디. tvN, 2026년 8월 3일 첫방(매주 월·화).
-- **[로또 1등도 출근합니다 (The Ordinary Jackpot)](https://www.viki.com/tv/41650c-the-ordinary-jackpot)** `[방영일: 2026-09-14, 2026-09-15, 2026-09-21, 2026-09-22, 2026-09-28, 2026-09-29, 2026-10-05, 2026-10-06, 2026-10-12, 2026-10-13]` `(확인: 2026-11-18)` — 📊 시청률 6.2% (10회 최종화, 닐슨코리아 전국유료가구) | 10부작 | 이준혁, 서현우, 오대환, 옥자연
-  > 위아래로 치이며 하루하루를 버티던 팀장 공은태가 로또 1등(13억)에 당첨된 후, 사직서 대신 당첨금을 품고 이전과는 다른 마음가짐으로 출근하는 K-직장인 오피스 드라마. tvN 월화드라마로 2026년 9월 14일 첫방(매주 월·화 21:00), 10부작. TVING에서는 tvN 본방보다 나흘 앞서 매주 목요일 18시에 2회씩 선공개(9/10부터) — 이제 TVING 채널 칸에는 그 선공개 날짜가 실제로 반영됨.
-- **[너에게 다이브 (Dive Into You)](https://www.viki.com/tv/41538c-dive-into-you)** `[방영일: 2026-09-26, 2026-09-27, 2026-10-03, 2026-10-04, 2026-10-10, 2026-10-11, 2026-10-17, 2026-10-18, 2026-10-24, 2026-10-25, 2026-10-31, 2026-11-01]` `(확인: 2026-11-18)` — 📊 시청률 0.6% (3회, 닐슨코리아 전국가구) | 12부작 | 김지연, 박서함, 장세혁, 문승유
-  > 오래된 캠코더를 통해 과거로 돌아갈 수 있게 된 쌍둥이 남매가 첫사랑을 구하려는 판타지 로맨틱 코미디. Channel A·Disney+ 2026년 9월 26일 첫 공개, Rakuten Viki 글로벌 공개.
-- **[엄마가 미쳤어요 (Mission: Mompossible)](https://www.viki.com/tv/41732c-mommy-to-mi-mi)** `[방영일: 2026-09-28, 2026-09-29, 2026-09-30, 2026-10-01, 2026-10-02, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-12, 2026-10-13, 2026-10-14, 2026-10-15, 2026-10-16, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30]` `(확인: 2026-11-26)` — 📊 시청률 10.6% (42회, 닐슨코리아 전국) | 120부작 | 김희정, 강경헌, 김영옥, 양희경, 조미령, 정민아, 동하
-  > 두 엄마와 자녀들이 얽히며 펼쳐지는 가족 성장 드라마. KBS1, 2026년 9월 28일 첫방. KBS 국내 편성표에서 11/2~6 26~30회, 매일 20:30 KST 확인. 이후 편성은 변경될 수 있음. 미국 Viki/KOCOWA의 11월 후속 날짜는 별도 확인 중이며 국내 편성을 자동 적용하지 않음. 미국 KOCOWA+ 41회, Viki 35회 제공 및 36회 예고 확인. 미국 서비스별 후속 공개일은 확인 중.
-- **[내가 떨릴 수 있게 (Make Me Tingle)](https://www.viki.com/tv/41700c)** `[방영일: 2026-10-15, 2026-10-22, 2026-10-29]` `(확인: 2026-11-18)` — 📊 시청률 TBD (다음 확인 시 업데이트) | 10부작 | 남지현, 김재영
-  > 사랑 없이는 안 하는 여자와 사랑 없이도 잘 하는 남자의 성(性)장 로맨틱 코미디. TVING 오리지널, Viki 글로벌 서비스. 미국 Viki의 11월 후속 날짜는 별도 확인 중이며 국내 편성을 자동 적용하지 않음. 11월 16일 미국 Viki에서 10화 전편 제공 확인. 미국 9~10화 최초 공개일은 확인 중.
-- **[크래시2: 분노의 도로 (Crash Season 2: Fury Road)](https://www.viki.com/tv/41539c-crash-2)** `[방영일: 2026-11-16]` `(확인: 2026-11-26)` — 📊 시청률 4.4% (4회, 자체 최고, 닐슨코리아 전국) | 12부작(예정) | 이민기, 곽선영, 허성태, 이호철, 문희, 박지성
-  > 교통범죄수사팀의 두 번째 수사 이야기. ENA 공식 첫 방송은 11월 16일 22:00 KST. 미국 Viki에서 4회까지 제공 확인, 미국 회차별 공개 날짜는 미확정. Hulu의 이번 시즌 공개 근거는 확인되지 않아 제외.
-- **[눈동자 (The Eyes)](https://www.viki.com/movies/41833c-the-eyes)** `(확인: 2026-11-16)` — 📊 시청률 TBD (다음 확인 시 업데이트) | 영화 | 신민아, 김남희
-  > 염지호 감독의 서스펜스 스릴러. 유전병으로 시력을 잃어가는 사진작가 서진(신민아, 쌍둥이 1인 2역)이 쌍둥이 동생의 의문스러운 죽음을 파헤치다 거대한 실체와 마주한다. 스페인 영화 《줄리아의 눈》(2010) 리메이크. 2026년 6월 24일 극장 개봉, 8월 VOD 서비스를 거쳐 10월 7일 한국 넷플릭스 공개(미국 넷플릭스 제공 여부는 미확인). 11월 16일 미국 Viki Pass 구독 제공 확인. 미국 Viki 최초 입점일은 미확인이며 한국 Netflix 공개일을 미국 일정으로 사용하지 않음.
-- **[여름방학 (Summer Vacation)](https://www.viki.com/tv/41747c)** `[방영일: 2026-10-26]` `(확인: 2026-11-18)` — 📊 시청률 TBD (다음 확인 시 업데이트) | 총 회차 확인 중 (Viki 8화 제공·9화 예고) | 조이현, 진영
-  > 하이틴 청춘 로맨스. Wavve 온리(OTT 독점) 드라마로 2026년 10월 26일 밤 10시 50분 공개, 한국 케이블 라이프타임에서도 방송; 미국 Rakuten Viki에서 2026년 10월 26일 1화 공개 확인. 미국 Viki에서 1~8화 제공과 9화 예고를 확인했으며 추가 회차의 절대 공개 날짜는 확인 중.
-- **[사랑이 온다 (Love on the Menu)](https://www.viki.com/tv/41624c)** `(확인: 2026-11-26)` — 📊 시청률 16.6% (33회, 닐슨코리아 전국) | 50부작 | 하석진, 안희연, 박유나, 배정남, 권해효
-  > 상처 입은 가족들과 두 남녀가 서로를 보듬으며 다시 일상을 차려가는 패밀리 드라마. KBS2 매주 토·일 오후 8시(KST) 방송. 미국 KOCOWA+ 제공 중이며 날짜별 미국 공개 일정은 확인 중. 미국 Viki 작품 페이지도 확인했으며 회차별 미국 공개일은 확인 중.
-- **[굿파트너2 (Good Partner 2)](https://www.viki.com/tv/41620c-good-partner-2)** `(확인: 2026-11-30)` — 📊 시청률 7.7% (2회, 최고 10%, 닐슨코리아 전국) | 16부작 | 장나라, 김혜윤, 표지훈, 박해진
-  > 서로 다른 방식으로 이혼 사건을 맡는 변호사들의 이야기. SBS 금토드라마, 11월 20일 밤 9시 50분 첫방. 미국 Viki에서 2화까지 제공하며 날짜별 미국 공개 일정은 확인 중.
-- **[보스의 노골적 취향 (What a Boss Wants)](https://www.viki.com/tv/41649c-what-a-boss-wants)** `(확인: 2026-11-26)` — 📊 시청률 TBD (다음 확인 시 업데이트) | 12부작(예정) | 성훈, 오세영, 이정신
-  > 논리를 중시하는 재벌 보스와 인디밴드 보컬의 로맨스. MBN 11월 26일 6회 다시보기와 12월 2일 7회 예고 확인. 미국 Viki 6화 제공. 미국 회차별 공개일은 확인 중.
-- **[대리수능 (The Substitute)](https://www.viki.com/tv/41701c-the-substitute)** `(확인: 2026-11-30)` — 📊 시청률 TBD (다음 확인 시 업데이트) | 10부작 | 배현성, 차강윤, 박윤호, 엄지원
-  > 수능을 둘러싼 위험한 거래에 휘말리는 청춘들의 범죄 스릴러. 한국 TVING에서 11월 23일 1~2화 공개. 미국 Viki의 회차별 공개일은 확인 중.
-- **[마침내, 봄 (Finally, Spring)](https://www.viki.com/tv/41757c)** `[전편 공개: 2026-11-01~]` `(확인: 2026-11-09)` — 📊 시청률 확인 중 | 6부작 | 출연진 공식 확인 중
-  > 15년간 우정을 이어온 두 남자가 오래 숨겨 온 감정과 마주하는 로맨스. 미국 Viki에서 6화 제공을 확인. 정확한 최초 입점일과 출연진은 확인 중.
-- **[도화 (The Painted Soul)](https://www.viki.com/tv/41671c)** `[방영일: 2026-11-01]` `(확인: 2026-11-18)` — 📊 시청률 확인 중 | 총 회차 확인 중 (Viki 10화 제공) | 성우 공식 확인 중
-  > 그림에 봉인된 혼이 풀려나며 벌어지는 판타지 로맨스 애니메이션. 미국 Viki에서 1~10화 제공를 확인. 정확한 최초 공개일·후속 회차 절대 날짜와 성우 정보는 확인 중.
-
 ### `KR 01 SBS`
 - **[재벌X형사 시즌 2 (Flex x Cop Season 2)](https://programs.sbs.co.kr/drama/flexxcop2)** `[방영일: 2026-08-07, 2026-08-08, 2026-08-14, 2026-08-15, 2026-08-21, 2026-08-22, 2026-08-28, 2026-08-29, 2026-09-04, 2026-09-05, 2026-09-11, 2026-09-12, 2026-09-18, 2026-09-19]` `(확인: 2026-10-19)` — 📊 시청률 11.8% (14회 최종화, 닐슨코리아 전국가구) | 14부작 | 안보현, 정은채, 강상준, 김신비
   > 재벌 3세 낙하산 형사 진이수가 새 파트너와 함께 더 거대한 재벌가 부패 카르텔을 쫓는 통쾌한 수사극. SBS, 2026년 8월 7일 첫방(매주 금·토), 시즌1 뛰어넘는 화제성으로 출발.
@@ -215,8 +182,8 @@ tags: [kdrama, streaming, us_tv_guide, tv_schedule, channel_matrix, live_weekly]
   > 하나의 기억을 두고 정반대로 주장하는 두 남녀의 충돌을 그린 심리 스릴러. MBC 금토드라마로 2026년 10월 30일 금요일 밤 9시 50분 첫방. 미국은 Hulu에서 영문 제목 『The Perfect Lie』로 공개. 12월 후속 회차의 미국 공개일은 확인 중.
 - **[가족관계증명서 (Family Register)](https://m.imbc.com/program/1006903100000100000)** `[방영일: 2026-07-06, 2026-10-29, 2026-10-30, 2026-11-02, 2026-11-03, 2026-11-05, 2026-11-06, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04]` `(확인: 2026-11-30)` — 📊 시청률 5.6% (86회, 닐슨코리아 전국) | 총 회차 수 확인 중 | 박세영, 한고은, 임지은, 성이언, 박솔라, 서도영, 전승빈
   > 가족의 비밀과 편견 속에서 자신의 삶을 찾는 여성의 이야기. MBC 월~금 저녁 7시 5분 방송. MBC 11월 26일 89회 다시보기와 27일 90회 예고, 미국 KOCOWA+ 89화 제공 확인. 미국 회차별 공개일은 확인 중.
-- **[너의 그라운드 (Your Ground)](https://enews.imbc.com/News/RetrieveNewsInfo/526225)** `[방영일: 2026-12-11, 2026-12-12]` `(확인: 2026-11-30)` — 📊 시청률 확인 중 | 10부작 | 한효주, 공명, 김신록, 성준
-  > 야구를 멈췄던 선수와 변호사 출신 에이전트가 다시 꿈에 도전하는 이야기. iMBC의 웨이브 12월 라인업에 따르면 MBC에서 12월 11일 첫 방송하고 한국 웨이브에서도 제공한다. 웨이브 회차별 공개 시각과 작품 직링크는 확인 중.
+- **[너의 그라운드 (Your Ground)](https://enews.imbc.com/News/RetrieveNewsInfo/526225)** `[방영일: 2026-12-25, 2026-12-26]` `(확인: 2026-12-01)` — 📊 시청률 확인 중 | 10부작 | 한효주, 공명, 김신록, 성준
+  > 야구를 멈췄던 선수와 변호사 출신 에이전트가 다시 꿈에 도전하는 이야기. MBC 금토드라마, '라이어' 후속으로 2주 편성 공백 뒤 12월 25일 밤 9시 50분 첫 방송.
 
 ### `KR 03 KBS2`
 - **[욕망의 덫 (A Trap Called Desire)](https://program.kbs.co.kr/2tv/drama/yokmang)** `[방영일: 2026-08-10, 2026-08-11, 2026-08-12, 2026-08-13, 2026-08-14, 2026-08-17, 2026-08-18, 2026-08-19, 2026-08-20, 2026-08-21, 2026-08-24, 2026-08-25, 2026-08-26, 2026-08-27, 2026-08-28, 2026-08-31, 2026-09-01, 2026-09-02, 2026-09-03, 2026-09-04, 2026-09-07, 2026-09-08, 2026-09-09, 2026-09-10, 2026-09-11, 2026-09-14, 2026-09-15, 2026-09-16, 2026-09-17, 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25, 2026-09-28, 2026-09-29, 2026-09-30, 2026-10-01, 2026-10-02, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-12, 2026-10-13, 2026-10-14, 2026-10-15, 2026-10-16, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-09, 2026-11-10, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04]` `(확인: 2026-11-30)` — 📊 시청률 8.5% (64회, 닐슨코리아 전국) | 106부작 (KBS2 일일드라마) | 장서희, 전혜원, 주새벽, 설정환, 장세현, 유태웅, 윤해영
@@ -333,8 +300,8 @@ tags: [kdrama, streaming, us_tv_guide, tv_schedule, channel_matrix, live_weekly]
   > 하이틴 청춘 로맨스. Wavve 온리(OTT 독점) 드라마로 2026년 10월 26일 밤 10시 50분 공개, 한국 케이블 라이프타임에서도 방송; 미국 Rakuten Viki에서 2026년 10월 26일 1화 공개 확인. 미국 Viki에서 1~8화 제공과 9화 예고를 확인했으며 추가 회차의 절대 공개 날짜는 확인 중.
 - **[옆자리, 프란체스카 (Francesca Next Door)](https://www.wavve.com)** `[방영일: 2026-11-06]` `(확인: 2026-11-18)` — 📊 시청률 TBD (다음 확인 시 업데이트) | 총 회차 확인 중 (KOCOWA+ 4화 제공 확인) | 한수아, 김현진, 이승규
   > 고등학교를 무대로 뱀파이어와 학생들의 만남을 그린 '안녕, 프란체스카' 스핀오프. 미국 KOCOWA+는11/5, 한국 Wavve는11/6 첫 공개. 총 회차와 일괄 공개 여부는 확인 중. 미국 KOCOWA+에서 1~4화 제공을 확인했으며 회차별 미국 공개 날짜는 확인 중.
-- **[너의 그라운드 (Your Ground)](https://www.wavve.com/)** `(확인: 2026-11-30)` — 📊 시청률 확인 중 | 10부작 | 한효주, 공명, 김신록, 성준
-  > 야구를 멈췄던 선수와 변호사 출신 에이전트가 다시 꿈에 도전하는 이야기. iMBC의 웨이브 12월 라인업에 따르면 MBC에서 12월 11일 첫 방송하고 한국 웨이브에서도 제공한다. 웨이브 회차별 공개 시각과 작품 직링크는 확인 중.
+- **[너의 그라운드 (Your Ground)](https://www.wavve.com/)** `(확인: 2026-12-01)` — 📊 시청률 확인 중 | 10부작 | 한효주, 공명, 김신록, 성준
+  > 야구를 멈췄던 선수와 변호사 출신 에이전트가 다시 꿈에 도전하는 이야기. MBC 금토드라마, '라이어' 후속으로 2주 편성 공백 뒤 12월 25일 밤 9시 50분 첫 방송.
 
 ### `KR 15 COUPANG PLAY`
 - **[너 말고 다른 연애 (A Love Other Than Yours)](https://www.coupangplay.com)** `[방영일: 2026-09-12, 2026-09-13, 2026-09-19, 2026-09-20, 2026-09-26, 2026-09-27, 2026-10-03, 2026-10-04, 2026-10-10, 2026-10-11, 2026-10-17, 2026-10-18, 2026-10-24, 2026-10-25, 2026-10-31, 2026-11-01]` `(확인: 2026-11-18)` — 📊 시청률 2.3% (6회, 닐슨코리아 전국가구) | 14부작 | 서강준, 안은진, 이주안, 조아람
@@ -347,7 +314,7 @@ tags: [kdrama, streaming, us_tv_guide, tv_schedule, channel_matrix, live_weekly]
   > 강남 피부과의 코디팀·간호팀·원장 사이 미묘한 권력 관계와 직장 내 암투를 그린 메디컬 시트콤. 쿠팡플레이 공식 발표 기준 12월 3일 오후 5시 첫 공개, 매주 목요일 공개 예정. 시청용 작품 직링크 확인 중으로 공식 소개 링크를 제공.
 - **[신의 구슬 (Sacred Jewel)](https://news.coupang.com/archives/68701/?source=kdrama)** `[방영일: 2026-12-05]` `(확인: 2026-11-30)` — 📊 시청률 확인 중 | 14부작 | 안보현, 이성민, 수현, 하윤경, 윤균상
   > 1258년 고려, 나라를 지키는 성물 관음보주를 찾아 전쟁터로 나선 호송대와 그들을 구하려는 황녀의 이야기. JTBC 12월 5일 밤 10시 40분 첫 방송. 한국 쿠팡플레이는 1화부터 동시 방영하며 방송 뒤 다시보기를 독점 제공한다. SLL은 Prime Video 해외 공개를 안내했다. 미국 Prime 작품 직링크 및 회차별 공개 일정은 확인 중.
-- **[가족계획 시즌 2 (Family Matters Season 2)](https://news.coupang.com/archives/61183/)** `[방영일: 2026-12-18]` `(확인: 2026-11-30)` — 📊 시청률 확인 중 | 확인 중 | 배두나, 백윤식, 박병은, 로몬, 이수현
+- **[가족계획 시즌 2 (Family Matters Season 2)](https://news.coupang.com/archives/61183/)** `[방영일: 2026-12-18]` `(확인: 2026-12-01)` — 📊 시청률 확인 중 | 확인 중 | 배두나, 백윤식, 박병은, 로몬, 이수현
   > 과거를 숨기고 새 도시로 떠난 영수네 가족이 더 거대한 적으로부터 서로를 지키려는 이야기. 쿠팡플레이 공식 채널 기준 12월 18일 오후 8시 한국 첫 공개. 공개 회차 수와 시즌 2 시청 직링크는 확인 중.
 
 ---
